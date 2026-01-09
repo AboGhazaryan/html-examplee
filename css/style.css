@@ -1,16 +1,15 @@
 body {
 	margin: 0;
-	background: url("../images/b_coffee.jpg");
+
 }
 *{
 	box-sizing: border-box;
 }
 .main {
     width: 100%;
-    background-image: url(images/b_coffee.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-
+	background: url("../images/b_coffee.jpg");
 }
 .menu{
     width: 100%;
